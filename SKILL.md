@@ -4,7 +4,7 @@ description: >-
   Use when drafting, outlining, restructuring, polishing, formatting, or
   quality-checking/peer-reviewing Chinese nursing research proposals ("写本子"),
   Jiangsu or provincial specialist nurse graduation and opening reports across
-  all nursing specialties (江苏省及各省全专科护士结业报告/开题报告/开题答辩汇报与评委追问准备：
+  all nursing specialties (全专科护士结业报告/开题报告/开题答辩汇报与评委追问准备：
   手术室、重症ICU、急诊、儿科、妇产、骨科、肿瘤、心血管、老年、中医、伤口造口、血液净化、
   麻醉、消毒供应、护理管理等), or hospital and municipal clinical nursing grant
   applications (院级/市卫健委/市科技局临床护理科研标书).

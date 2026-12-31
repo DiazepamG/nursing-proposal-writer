@@ -1,4 +1,4 @@
-# 🏥 `nursing-proposal-writer` — 江苏省专科护士开题/结业报告及临床护理科研标书通用 AI 技能群
+# 🏥 `nursing-proposal-writer` — 专科护士开题/结业报告及临床护理科研标书通用 AI 技能群
 
 [![Version](https://img.shields.io/badge/version-3.0.0-blue.svg)](#)
 [![Standard](https://img.shields.io/badge/standard-江苏省专科护士双基地体例_%7C_市局院级护理标书-success.svg)](#)

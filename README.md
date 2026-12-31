@@ -8,6 +8,14 @@
 [![Compatible](https://img.shields.io/badge/compatible-Antigravity_%7C_Claude_Code_%7C_Codex_CLI_%7C_Gemini_CLI-purple.svg)](#)
 
 > 👋 **零基础临床护士请先看这里**：不懂代码、不想记术语？请直接打开 👉 **[《📘 小白保姆级使用说明书（复制话术即用）》](./小白使用说明书.md)**！
+> 
+告诉你的智能体：请帮我安装这个skill https://github.com/DiazepamG/nursing-proposal-writer
+
+**初心：skill不是许愿池，它可以帮你省下不必要浪费的时间，但是不能帮你编造伪科学的科研问题，也不会一键生成你的课题成果，从0-1的过程，是你自己的事。**
+
+
+
+
 
 ---
 
